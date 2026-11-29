@@ -435,7 +435,7 @@ Prepare_config ()
 		esac
 	fi
 
-	if [ -n ${_LB_BOOTAPPEND_PRESEED} ]
+	if [ -n "${_LB_BOOTAPPEND_PRESEED}" ]
 	then
 		LB_BOOTAPPEND_INSTALL="${LB_BOOTAPPEND_INSTALL} ${_LB_BOOTAPPEND_PRESEED}"
 	fi
